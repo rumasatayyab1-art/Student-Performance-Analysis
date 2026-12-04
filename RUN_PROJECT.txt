@@ -1,0 +1,15 @@
+STUDENT PERFORMANCE ANALYSIS - RUN GUIDE
+
+1. Extract this ZIP file.
+2. Open Command Prompt in the extracted "student performance analysis" folder.
+3. Install required packages (first time only):
+   python -m pip install -r requirements.txt
+4. Start the dashboard:
+   streamlit run app.py
+5. The browser opens the dashboard. Use the left sidebar to open all analysis pages.
+
+IMPORTANT:
+- Keep app.py, all CSV files, and the pages folder together in the same project folder.
+- The Jupyter notebook is included as the original analysis record.
+- Run the notebook from this folder if you need to regenerate its CSV outputs.
+- No machine-learning model is used.
