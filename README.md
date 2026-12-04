@@ -1,24 +1,44 @@
 # Student Performance Analysis
 
-A Python-based project for analyzing student performance using datasets, statistical analysis, and a dashboard.
+This project is based on student performance analysis using Python. It includes data analysis, statistical calculations, data visualization, and an interactive dashboard.
 
-## Files
-- `app.py` — main Python dashboard application
-- `requirements.txt` — Python dependencies
-- `RUN_PROJECT.txt` — project run instructions
-- `student_performance_analysis2.ipynb` — Jupyter Notebook
-- CSV files — datasets and analysis outputs
+## Project Files
 
-## Run locally
+- `app.py` – Main dashboard file
+- `requirements.txt` – Required libraries
+- `RUN_PROJECT.txt` – Instructions to run the project
+- `student_performance_analysis2.ipynb` – Jupyter Notebook
+- CSV files – Original and processed datasets
+
+## Dataset
+
+The dataset used in this project is **Student Performance Factors**, downloaded from Kaggle.
+
+- **Author:** Lai Nguyen
+- **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors)
+- **License:** CC0 1.0 – Public Domain
+
+The dataset is used for educational purposes and data analysis.
+
+## Tools & Libraries
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Altair
+- Streamlit
+- Jupyter Notebook
+
+## How to Run
+
 1. Install Python.
-2. Open a terminal in this project folder.
-3. Install dependencies:
+2. Open the project folder in VS Code or terminal.
+3. Install the required libraries:
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+   `pip install -r requirements.txt`
 
-4. Follow the instructions in `RUN_PROJECT.txt` to run the project.
+4. Run the dashboard:
 
-## Note
-This repository excludes local database files and temporary editor files. Do not upload passwords, API keys, or private student information.
+   `streamlit run app.py`
